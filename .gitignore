@@ -1,0 +1,13 @@
+# 1. Credentials / Environment Variables (TỐI QUAN TRỌNG PHẢI IGNORE)
+.env
+
+# 2. Airflow Runtime Artifacts
+# Không cần commit các thư mục runtime của Airflow/Docker.
+/logs/
+/temp_data/ 
+__pycache__/
+.venv
+
+# 3. File do IDE tạo ra (Nếu dùng VSCode/PyCharm)
+.vscode/
+.idea/

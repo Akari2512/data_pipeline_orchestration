@@ -2,7 +2,7 @@
 
 ## 🧩 Project Overview
 
-This is an **Data Engineering project** designed to build a reliable and scalable **ETL (Extract, Transform, Load)** pipeline.  
+This is an **end-to-end Data Engineering project** designed to build a reliable and scalable **ETL (Extract, Transform, Load)** pipeline.  
 It focuses on collecting trending repository data related to **Data Engineering**, **Python**, and **MLOps** from the **GitHub API** and storing the structured results in a **MySQL Data Warehouse**.
 
 The pipeline is fully orchestrated using **Apache Airflow on Docker**, emphasizing performance optimization (**Bulk Loading**) and automated **Data Quality (DQ)** checks.
